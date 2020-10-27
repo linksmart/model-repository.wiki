@@ -1,9 +1,9 @@
 
-## **1. Overview**
+## 1. Overview
 
 The goal of this service is to provide a common framework for easy creation and management of Domain and Deployment Models for LS.
 
-Almost everyone project has to deal with some domain specific information/knowledge and with some deployment specific information (IP addresses, event topics and so on). Application specific deployment information is needed to configure LS for each particular application. Usually such deployment information is tightly connected with the domain model, as they both are related to the same objects from the physical world (e.g., buildings, rooms, appliances, sensors, actuators …). To avoid developing the same ideas several times or to hardcode deployment-specific properties of the entities it would be feasible to have a common framework for domain and deployment models, so that they all use the same concepts and data formats to describe different entities across components.
+Almost everyone project has to deal with some domain specific information/knowledge and with some deployment specific information (IP addresses, event topics and so on). Application specific deployment information is needed to configure LS for each particular application. Usually such deployment information is tightly connected with the domain model, as they both are related to the same objects from the physical world (e.g., buildings, rooms, appliances, sensors, actuators). To avoid developing the same ideas several times or to hardcode deployment-specific properties of the entities it would be feasible to have a common framework for domain and deployment models, so that they all use the same concepts and data formats to describe different entities across components.
 
 Domain and Deployment Models are going to be considered as:
 
@@ -13,11 +13,11 @@ Domain and Deployment Models are going to be considered as:
 
 The goal is to have a common procedure to describe entities of the software systems getting build with and around LinkSmart, to have common understanding, and to increase code re-use. In the optimal case, there would be components dealing with generic application logic that can be dynamically configured and re-used across applications. For example, the  **Deployment Model**  can be used as a basis for unifying the configuration of  [Device Connectors](https://docs.linksmart.eu/pages/viewpage.action?pageId=2130036)  or other device integration components, which in turn will enable creating tools/GUI allowing to configure different Device Connectors, and etc.
 
-## **2. Realization**
+## 2. Realization
 
 Assuming that a  **UML**  is used to specify the  **Domain Model**, encompassing at least a  _Class Diagram_  and an  _Object Diagram_, then the  **Deployment Model**  is implemented by customization/extension of these  _Class_  and  _Object Diagrams_. The Metadata Interchange (XMI) format will be used as standard data format to store and exchange the resulting UML models. XMI representation of the  **Deployment Model**  is used afterwards to automatically create a  [JSON version](https://docs.linksmart.eu/display/MR/Serialization+Format+Specification)  which can be directly used by LinkSmart components and applications. The following diagram summarizes the overall process:
 
-![](https://docs.linksmart.eu/download/attachments/5570602/LinkSmart-Models-workflow.png?version=1&modificationDate=1502814195000&api=v2)
+![](figures/LinkSmart-Models-workflow.png)
 
 The following Class Diagram represents deployment information required by LinkSmart.
 
@@ -113,6 +113,6 @@ In the Domain Model Object Diagram we need to define appropriate values for all 
 
 The resulting Deployment Model [simple_deployment.vpp](https://docs.linksmart.eu/download/attachments/5570602/simple_deployment.vpp?version=1&modificationDate=1502887392000&api=v2)  can be exporter in XMI format [simple_deployment.xmi](https://docs.linksmart.eu/download/attachments/5570602/simple_deployment.xmi?version=1&modificationDate=1502887446000&api=v2)  and using the repository functionality we can create deployment model in  [JSON format](https://docs.linksmart.eu/download/attachments/5570602/simple_deployment.json?version=1&modificationDate=1502887826000&api=v2).
 
-## **3. Repository Functionality**
+## 3. Repository Functionality
 
-The  [Model Repository API](https://docs.linksmart.eu/display/MR/Model+Repository+API)  section describes how the service can be used and what functions it provides.
+The  [Model Repository API](Model-Repository-API) section describes how the service can be used and what functions it provides.
