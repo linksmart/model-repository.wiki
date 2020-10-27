@@ -23,7 +23,7 @@ The following Class Diagram represents deployment information required by LinkSm
 
   
 
-![](https://docs.linksmart.eu/download/attachments/5570602/LinkSmart22.jpg?version=1&modificationDate=1502814692000&api=v2)
+![](figures/LinkSmart22.jpg)
 
   
 
@@ -49,17 +49,17 @@ For Example, starting from a simple Domain Model with the following Class Diagra
 
   
 
-![](https://docs.linksmart.eu/download/attachments/5570602/Simple_domain_Class-Diagram.png?version=1&modificationDate=1502814768000&api=v2)
+![](figures/Simple_domain_Class-Diagram.png)
 
   
 
 and with the following Object Diagram:
 
-![](https://docs.linksmart.eu/download/attachments/5570602/Simple_domain_Object-Diagram.png?version=1&modificationDate=1502814803000&api=v2)
+![](figures/Simple_domain_Object-Diagram.png)
 
   
 
-[simple_domain.vpp](https://docs.linksmart.eu/download/attachments/5570602/simple_domain.vpp?version=1&modificationDate=1502886908000&api=v2)[, simple_domain.xmi](https://docs.linksmart.eu/download/attachments/5570602/simple_domain.xmi?version=1&modificationDate=1502886983000&api=v2)
+[simple_domain.vpp](figures/simple_domain.vpp)[simple_domain.xmi](figures/simple_domain.xmi)
 
 we have to identify the Domain Model classes which are kind-of LinkSmart classes and apply to them the appropriate stereotypes. Assuming that the Class_1 is a kind of LinkSmart Device and that the Class_2 is a kind of LinkSmart Resource and the association with the name Assoc is a kind of LinkSmart association, then the Domain Model Class Diagram is modified in the following form after the application of the stereotypes to it.
 
